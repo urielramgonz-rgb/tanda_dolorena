@@ -1,0 +1,5 @@
+Comando ejecutado: flutter test
+
+Error observado antes de implementar la regla de aportación repetida:
+Member not found: 'yaAporto'.
+Some tests failed.

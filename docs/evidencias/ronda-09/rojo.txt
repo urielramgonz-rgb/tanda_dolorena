@@ -1,0 +1,5 @@
+Comando ejecutado: flutter test
+
+test/tanda_screen_test.dart: Error when reading 'lib/presentation/tanda_screen.dart': no se encuentra la ruta.
+test/tanda_screen_test.dart: Method not found: 'TandaScreen'.
+00:00 +11 -2: Some tests failed.

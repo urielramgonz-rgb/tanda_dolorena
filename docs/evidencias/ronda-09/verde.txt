@@ -1,0 +1,17 @@
+Comando ejecutado: flutter test
+
+00:00 +0: loading C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart
+00:00 +0: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: registra una aportacion valida en la ronda actual
+00:00 +1: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: un participante no puede aportar dos veces en la misma ronda
+00:00 +2: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: alguien que no pertenece a la tanda no puede aportar
+00:00 +3: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: puedeCerrarRonda es falso si falta algun participante por aportar
+00:00 +4: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: puedeCerrarRonda es verdadero cuando todos ya aportaron
+00:00 +5: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: cerrar la ronda entrega el turno al beneficiario y avanza
+00:00 +6: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: no se puede cerrar la ronda si algun participante no ha aportado
+00:00 +7: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: haTerminado es falso mientras queden turnos pendientes
+00:00 +8: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: haTerminado es verdadero cuando todos ya recibieron su turno
+00:00 +9: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: no se puede aportar una vez que la tanda ha terminado
+00:00 +10: C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart: simulacion completa: 3 vecinas completan una tanda de principio a fin
+00:00 +11: C:/Users/uriel/tanda_dolorena/test/tanda_screen_test.dart: muestra la ronda, el orden de turnos y las aportaciones
+00:00 +12: C:/Users/uriel/tanda_dolorena/test/tanda_screen_test.dart: entrega cada turno en orden y muestra el final de la tanda
+00:01 +13: All tests passed!

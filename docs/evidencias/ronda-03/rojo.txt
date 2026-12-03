@@ -1,0 +1,9 @@
+Comando ejecutado: flutter test
+
+00:00 +0: loading C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart
+test/servicio_tanda_test.dart:46:43: Error: Member not found: 'participanteInvalido'.
+    expect(resultado, ResultadoAportacion.participanteInvalido);
+                                          ^^^^^^^^^^^^^^^^^^^^
+00:00 +0 -1: loading C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart [E]
+Compilation failed for testPath=C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart.
+00:00 +0 -1: Some tests failed.

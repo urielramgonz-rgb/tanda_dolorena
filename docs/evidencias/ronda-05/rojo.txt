@@ -1,0 +1,7 @@
+Comando ejecutado: flutter test
+
+00:00 +0: loading C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart
+test/servicio_tanda_test.dart: Error: Error when reading 'lib/logica/resultado_cierre.dart': El sistema no puede encontrar el archivo especificado
+test/servicio_tanda_test.dart: Error: Undefined name 'ResultadoCierre'.
+test/servicio_tanda_test.dart: Error: The method 'cerrarRondaYAvanzar' isn't defined for the type 'ServicioTanda'.
+00:00 +0 -1: Some tests failed.

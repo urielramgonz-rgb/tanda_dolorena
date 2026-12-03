@@ -1,0 +1,6 @@
+Comando ejecutado: flutter test
+
+00:00 +0: loading C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart
+test/servicio_tanda_test.dart: Error: Member not found: 'tandaTerminada'.
+test/servicio_tanda_test.dart: Error: The method 'haTerminado' isn't defined for the type 'ServicioTanda'.
+00:00 +0 -1: Some tests failed.

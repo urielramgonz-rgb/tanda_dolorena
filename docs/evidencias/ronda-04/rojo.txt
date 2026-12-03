@@ -1,0 +1,7 @@
+Comando ejecutado: flutter test
+
+00:00 +0: loading C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart
+test/servicio_tanda_test.dart:56:21: Error: The method 'puedeCerrarRonda' isn't defined for the type 'ServicioTanda'.
+test/servicio_tanda_test.dart:67:21: Error: The method 'puedeCerrarRonda' isn't defined for the type 'ServicioTanda'.
+00:00 +0 -1: loading C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart [E]
+00:00 +0 -1: Some tests failed.

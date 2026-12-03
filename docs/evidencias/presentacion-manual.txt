@@ -1,0 +1,9 @@
+Comprobación manual completada el 3 de diciembre de 2026 en Chrome con `flutter run -d chrome`.
+
+- La pantalla inicial mostró la ronda 1 de 4 y a Ana como turno actual.
+- En cada una de las cuatro rondas, Ana, Beto, Carla y Diego registraron su aportación. Después se cerró la ronda.
+- Los avisos de entrega confirmaron, en orden, los turnos de Ana, Beto, Carla y Diego.
+- Al terminar, la pantalla mostró “Tanda completada” y “4 de 4 vecinos ya recibieron su turno”; los cuatro participantes aparecieron con marca de recibido.
+- La suite acumulada ya había terminado con 12 pruebas aprobadas: 10 de lógica y 2 de widgets. La salida está en `verificacion-actual.txt`.
+
+La captura de la pantalla final se guardó en `presentacion-final.png` y está enlazada en `README.md`.

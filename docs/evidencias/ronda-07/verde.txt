@@ -1,0 +1,14 @@
+Comando ejecutado: flutter test
+
+00:00 +0: loading C:/Users/uriel/tanda_dolorena/test/servicio_tanda_test.dart
+00:00 +0: registra una aportacion valida en la ronda actual
+00:00 +1: un participante no puede aportar dos veces en la misma ronda
+00:00 +2: alguien que no pertenece a la tanda no puede aportar
+00:00 +3: puedeCerrarRonda es falso si falta algun participante por aportar
+00:00 +4: puedeCerrarRonda es verdadero cuando todos ya aportaron
+00:00 +5: cerrar la ronda entrega el turno al beneficiario y avanza
+00:00 +6: no se puede cerrar la ronda si algun participante no ha aportado
+00:00 +7: haTerminado es falso mientras queden turnos pendientes
+00:00 +8: haTerminado es verdadero cuando todos ya recibieron su turno
+00:00 +9: no se puede aportar una vez que la tanda ha terminado
+00:00 +10: All tests passed!
