@@ -34,25 +34,25 @@ Las capturas reales de cada ronda se muestran aquí. El [índice de evidencias](
 
 | Ronda | Rojo | Verde / refactor |
 | --- | --- | --- |
-| 1 — Registrar aporte | <img src="docs/evidencias/ronda-01/rojo.png" width="360" alt="Ronda 1: prueba roja"> | <img src="docs/evidencias/ronda-01/verde.png" width="360" alt="Ronda 1: prueba verde"> |
-| 2 — Evitar aporte duplicado | <img src="docs/evidencias/ronda-02/rojo.png" width="360" alt="Ronda 2: prueba roja"> | <img src="docs/evidencias/ronda-02/verde.png" width="360" alt="Ronda 2: prueba verde"> |
-| 3 — Validar participante | <img src="docs/evidencias/ronda-03/rojo.png" width="360" alt="Ronda 3: prueba roja"> | <img src="docs/evidencias/ronda-03/verde.png" width="360" alt="Ronda 3: prueba verde"> |
-| 4 — Comprobar aportaciones para cerrar | <img src="docs/evidencias/ronda-04/rojo.png" width="360" alt="Ronda 4: prueba roja"> | <img src="docs/evidencias/ronda-04/verde.png" width="360" alt="Ronda 4: prueba verde"> |
-| 5 — Entregar el turno y avanzar | <img src="docs/evidencias/ronda-05/rojo.png" width="360" alt="Ronda 5: prueba roja"> | <img src="docs/evidencias/ronda-05/verde.png" width="360" alt="Ronda 5: prueba verde"> |
-| 6 — Rechazar cierre incompleto | La regla ya pasaba desde la ronda 5; no se provocó un fallo artificial. | <img src="docs/evidencias/ronda-06/verde.png" width="360" alt="Ronda 6: pruebas verdes"> |
-| 7 — Detectar fin de tanda | <img src="docs/evidencias/ronda-07/rojo.png" width="360" alt="Ronda 7: prueba roja"> | <img src="docs/evidencias/ronda-07/verde.png" width="360" alt="Ronda 7: prueba verde"> |
-| 8 — Refactor | No se agregó un fallo artificial. | <img src="docs/evidencias/ronda-08/refactor.png" width="360" alt="Ronda 8: pruebas después del refactor"> |
-| 9 — Pantalla y presentación | <img src="docs/evidencias/ronda-09/rojo.png" width="360" alt="Ronda 9: prueba roja"> | <img src="docs/evidencias/ronda-09/verde.png" width="360" alt="Ronda 9: pruebas de widgets verdes"> |
+| 1 — Registrar aporte | ![Ronda 1: prueba roja](docs/evidencias/ronda-01/rojo.png) | ![Ronda 1: prueba verde](docs/evidencias/ronda-01/verde.png) |
+| 2 — Evitar aporte duplicado | ![Ronda 2: prueba roja](docs/evidencias/ronda-02/rojo.png) | ![Ronda 2: prueba verde](docs/evidencias/ronda-02/verde.png) |
+| 3 — Validar participante | ![Ronda 3: prueba roja](docs/evidencias/ronda-03/rojo.png) | ![Ronda 3: prueba verde](docs/evidencias/ronda-03/verde.png) |
+| 4 — Comprobar aportaciones para cerrar | ![Ronda 4: prueba roja](docs/evidencias/ronda-04/rojo.png) | ![Ronda 4: prueba verde](docs/evidencias/ronda-04/verde.png) |
+| 5 — Entregar el turno y avanzar | ![Ronda 5: prueba roja](docs/evidencias/ronda-05/rojo.png) | ![Ronda 5: prueba verde](docs/evidencias/ronda-05/verde.png) |
+| 6 — Rechazar cierre incompleto | La regla ya pasaba desde la ronda 5; no se provocó un fallo artificial. | ![Ronda 6: pruebas verdes](docs/evidencias/ronda-06/verde.png) |
+| 7 — Detectar fin de tanda | ![Ronda 7: prueba roja](docs/evidencias/ronda-07/rojo.png) | ![Ronda 7: prueba verde](docs/evidencias/ronda-07/verde.png) |
+| 8 — Refactor | No se agregó un fallo artificial. | ![Ronda 8: pruebas después del refactor](docs/evidencias/ronda-08/refactor.png) |
+| 9 — Pantalla y presentación | ![Ronda 9: prueba roja](docs/evidencias/ronda-09/rojo.png) | ![Ronda 9: pruebas de widgets verdes](docs/evidencias/ronda-09/verde.png) |
 
 ### Integración
 
 Simulación completa de las tres rondas:
 
-<img src="docs/evidencias/integracion/verde.png" width="600" alt="Prueba de integración verde">
+![Prueba de integración verde](docs/evidencias/integracion/verde.png)
 
 ### Comprobación manual de la aplicación
 
 La tanda termina después de entregar los cuatro turnos:
 
-<img src="docs/evidencias/presentacion-final.png" width="700" alt="Pantalla final: tanda completada y cuatro turnos recibidos">
+![Pantalla final: tanda completada y cuatro turnos recibidos](docs/evidencias/presentacion-final.png)
 
